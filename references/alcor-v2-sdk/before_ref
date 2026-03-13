@@ -1,0 +1,24 @@
+=== Pruning Benchmark - Save baseline results ===
+
+Swap: 900.0000 TLM -> WAX
+Max hops: 3
+
+Pools with ticks: 6342
+routes generate: 2.117s
+Routes found: 7172
+
+Computing bestTradeWithSplit...
+split compute: 1.554s
+
+=== BEST TRADE RESULT ===
+Input: 900.0000 TLM
+Output: 239.46608759 WAX
+Price Impact: 0.3111%
+Swaps: 1
+
+=== SWAPS BREAKDOWN ===
+#1: 100% - TLM -> WAX
+    Pools: [0]
+    Output: 239.46608759
+
+Results saved to pruning-results.json
