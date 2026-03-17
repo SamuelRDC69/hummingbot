@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-01-28T21:45:02.619Z",
+  "input": "900.0000 TLM",
+  "output": "239.46608759 WAX",
+  "priceImpact": "0.3111",
+  "totalRoutes": 7172,
+  "swaps": [
+    {
+      "percent": 100,
+      "path": "TLM -> WAX",
+      "poolIds": [
+        0
+      ],
+      "output": "239.46608759"
+    }
+  ]
+}

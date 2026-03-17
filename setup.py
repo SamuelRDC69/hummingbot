@@ -81,6 +81,7 @@ def main():
         "web3",
         "xrpl-py>=4.4.0",
         "PyYaml>=0.2.5",
+        "eospy>=0.1.11",
     ]
 
     # --- 1. Define Flags (But don't pass them to Cython yet) ---
